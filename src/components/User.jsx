@@ -1,3 +1,5 @@
+import { Mail, Globe } from 'lucide-react';
+
 /**
  * Componente para renderizar nombre, foto, correo y país de un usario
  * @param {Object} props.user - Usuario a mostrar 
@@ -12,15 +14,17 @@ function User({user}){
             
             {/* Correo y país */}
             <div className="space-y-3">
-                <div className="flex flex-col bg-gray-50 hover:bg-gray-100 rounded-xl p-3">
-                    <div>
+                <div className="flex items-center gap-3 bg-gray-50 hover:bg-gray-100 rounded-xl p-3">
+                    <Mail className="w-5 h-5 text-gray-500" />
+                    <div className="flex-1">
                         <p className="text-gray-500 text-sm">Correo</p>
                         <p className="text-gray-800 break-all text-sm sm:text-base">{user.email}</p>
                     </div>
                 </div>
 
-                <div className="flex flex-col bg-gray-50 hover:bg-gray-100 rounded-xl p-3">
-                    <div>
+                <div className="flex items-center gap-3 bg-gray-50 hover:bg-gray-100 rounded-xl p-3">
+                    <Globe className="w-5 h-5 text-gray-500" />
+                    <div className="flex-1">
                         <p className="text-gray-500 text-sm">País</p>
                         <p className="text-gray-800 text-sm sm:text-base">{user.location.country}</p>
                     </div>
